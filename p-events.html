@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>amazing image</title>
+</head>
+<body style="background-color: #414141;color:aliceblue">
+
+    <ul id="images">
+        <li><img width="100px" id="photoshop" src = "ayush jain vs.jpg" alt=""></li>
+        <li><img width="100px" id="japan" src = "ayush jain vs.jpg" alt=""></li>
+        <li><img width="100px" id="river" src = "ayush jain vs.jpg" alt=""></li>
+        <li><img width="100px" id="owl" src = "ayush jain vs.jpg" alt=""></li>
+        <li><img width="100px" id="prayer" src = "ayush jain vs.jpg" alt=""></li>
+        <li><img width="100px" id="google" src = "ayush jain vs.jpg" alt=""></li>
+
+    </ul>
+    
+</body>
+<script>
+    
+/*    document.getElementById('river').onclick=function(){
+        alert("river clicked")
+    }
+        //tesra way
+    document.getElementById('owl').addEventListener('click',function(){
+        alert("owl clicked agin")
+    })
+    document.getElementById('images').addEventListener('click',function(e){
+        console.log("clicked inside the ul");
+    },false)
+      document.getElementById('google').addEventListener('click',function(e){
+        e.preventDefault();
+        e.stopPropagation()
+        console.log("google clicked");
+        
+    },false)*/
+    document.querySelector('#images').addEventListener('click',function(e){
+        console.log(e.target.tagName);
+        if(e.target.tagName==='IMG'){
+            console.log(e.target.id);
+           let removeIt=e.target.parentNode
+            removeIt.remove()
+           //e.target.remove();
+        }   
+    },false)
+</script>
+</html>
